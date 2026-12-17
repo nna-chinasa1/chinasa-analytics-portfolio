@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-brand-ivory text-brand-chocolate font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+  ::selection {
+    @apply bg-brand-gold/40 text-brand-chocolate;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-brand-chocolate px-6 py-3 text-sm font-semibold text-brand-ivory transition-colors duration-200 hover:bg-brand-rich focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold focus-visible:ring-offset-2;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-brand-goldmetal bg-brand-gold px-6 py-3 text-sm font-semibold text-brand-chocolate transition-colors duration-200 hover:bg-brand-goldpale focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-goldmetal focus-visible:ring-offset-2;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-brand-chocolate/30 bg-transparent px-6 py-3 text-sm font-semibold text-brand-chocolate transition-colors duration-200 hover:border-brand-goldmetal hover:bg-brand-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-goldmetal focus-visible:ring-offset-2;
+  }
+  .card {
+    @apply rounded-lg border border-brand-chocolate/10 bg-white shadow-card transition-shadow duration-200;
+  }
+  .card-hoverable:hover {
+    @apply shadow-card-hover;
+  }
+  .prose-portfolio p {
+    @apply mb-4 leading-relaxed;
+  }
+}
+
+@layer utilities {
+  .bg-data-grid {
+    background-image:
+      linear-gradient(rgba(212, 175, 106, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(212, 175, 106, 0.07) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
