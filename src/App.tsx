@@ -452,29 +452,79 @@ function App() {
           </div>
         </section>
 
-        {/* PROJECT PORTFOLIO PLACEHOLDER */}
+        {/* PROJECT PORTFOLIO */}
         <section id="projects" className="py-20 sm:py-24">
           <div className="container-site">
             <SectionHeading
               eyebrow="Project Portfolio"
               title="Research, analysis and completed projects."
-              description="A dedicated space for documenting completed analytical work, including objectives, methodology, data preparation, findings and visualisations."
+              description="Selected analytical projects demonstrating practical work in data integration, data quality assessment, exploratory analysis and reporting."
             />
 
-            <div className="border border-dashed border-brand-goldmetal/50 bg-brand-cream px-6 py-20 text-center">
-              <Database
-                size={38}
-                className="mx-auto mb-5 text-brand-goldmetal"
-              />
+            <div className="grid gap-8 md:grid-cols-2">
+              <article className="card overflow-hidden">
+                <div className="bg-brand-chocolate px-7 py-10 text-brand-ivory">
+                  <Database
+                    size={38}
+                    className="mb-5 text-brand-gold"
+                  />
 
-              <h3 className="font-serif text-2xl font-semibold">
-                Project Portfolio
-              </h3>
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">
+                    Data Analytics
+                  </p>
 
-              <p className="mx-auto mt-4 max-w-lg text-sm leading-7 text-brand-chocolate/65">
-                This section will feature completed projects and their
-                supporting documentation when they are ready for publication.
-              </p>
+                  <h3 className="mt-3 font-serif text-2xl font-semibold leading-snug">
+                    Learner Data Integration, Quality Review & Business Analysis
+                  </h3>
+                </div>
+
+                <div className="p-7">
+                  <p className="text-sm leading-7 text-brand-chocolate/70">
+                    An analytical project involving the integration and
+                    examination of learner demographics, registration and
+                    enrolment, and organisational programme data. The work
+                    focuses on preparing datasets for analysis, assessing
+                    data quality and exploring patterns across the integrated
+                    learner records.
+                  </p>
+
+                  <div className="mt-6">
+                    <h4 className="text-sm font-semibold text-brand-chocolate">
+                      Tools & Technologies
+                    </h4>
+
+                    <div className="mt-3 flex flex-wrap gap-2">
+                      {[
+                        'SQL',
+                        'PostgreSQL',
+                        'pgAdmin 4',
+                        'Data Integration',
+                        'Data Quality',
+                        'Exploratory Data Analysis',
+                      ].map((skill) => (
+                        <span
+                          key={skill}
+                          className="rounded-md bg-brand-cream px-3 py-2 text-xs text-brand-chocolate"
+                        >
+                          {skill}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="mt-7 border-t border-brand-chocolate/10 pt-6">
+                    <a
+                      href="https://github.com/nna-chinasa1/learner-data-integration-and-analysis"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-primary inline-flex"
+                    >
+                      View Project on GitHub
+                      <ArrowRight size={16} />
+                    </a>
+                  </div>
+                </div>
+              </article>
             </div>
           </div>
         </section>
@@ -1129,7 +1179,7 @@ function App() {
           </p>
 
           <p className="text-xs">
-            © {new Date().getFullYear()} All rights reserved.
+            ©️ {new Date().getFullYear()} All rights reserved.
           </p>
 
           <a
